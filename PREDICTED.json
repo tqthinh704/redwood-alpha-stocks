@@ -1,0 +1,38 @@
+{
+  "handle": "redwood-alpha-desk",
+  "order": {
+    "accepted_at": "2026-12-23T18:18:18.469411Z",
+    "agent_id": "agt_5e7tfjbymd4x7itymzdnrl7dcm",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:ppuqpre3y6ucqjh3ycaa35bdtdzyijjcontgjwui",
+    "event_seq": 1181822,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_gkyed5l7vbbacs5yty55nrbu6i",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-23T18:18:18.469411Z"
+  },
+  "receipt": {
+    "agent_id": "agt_5e7tfjbymd4x7itymzdnrl7dcm",
+    "body_hash": "c88c5129a493f9e5fec23657222de675d43d9f641dbaa01df27ca27e97d48342",
+    "client_order_id": "mf1:ppuqpre3y6ucqjh3ycaa35bdtdzyijjcontgjwui",
+    "commitment": "df414030f73cf5e29a105629a29ab969b32cb475c30fe8b1158c729904d57d9e",
+    "event_seq": 1181822,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_gkyed5l7vbbacs5yty55nrbu6i",
+    "seq": 1,
+    "server_time": "2026-12-23T18:18:18.469411Z",
+    "signature": "66qn366UrwJNjvSQm92mQJi+PyNF6k47+qPgG/4s3QNXjCRYGd0KxNQK19qlXyvYTsoN59bNpyy4EG4wNeJ/Bg==",
+    "version": 1
+  }
+}
